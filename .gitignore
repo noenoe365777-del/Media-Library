@@ -1,0 +1,6 @@
+.env
+.env.example
+/vendor/
+*.log
+/node_modules/
+config.php
